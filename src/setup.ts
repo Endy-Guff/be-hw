@@ -9,8 +9,8 @@ export const setup = (app: express.Express) => {
     response.send("<h2>Привет Express!</h2>");
   });
 
-  app.use('/hometask_01/api/testing', testingRouter)
-  app.use('/hometask_01/api/videos', videoRouter)
+  app.use('/testing', testingRouter)
+  app.use('/videos', videoRouter)
 
   return app
 }
