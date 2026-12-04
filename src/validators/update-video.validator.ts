@@ -39,8 +39,8 @@ export const validateUpdateVideoDto = (body: IUpdateVideoDto): IErrorMessage[] =
   }
 
   if (body.minAgeRestriction !== undefined && body.minAgeRestriction !== null) {
-    if (typeof body.minAgeRestriction !== 'number' || body.minAgeRestriction < 1 || body.minAgeRestriction > 16) {
-      errors.push({ message: 'minAgeRestriction must be null or between 1 and 16', field: 'minAgeRestriction' })
+    if (typeof body.minAgeRestriction !== 'number' || body.minAgeRestriction < 1 || body.minAgeRestriction > 18) {
+      errors.push({ message: 'minAgeRestriction must be null or between 1 and 18', field: 'minAgeRestriction' })
     }
   }
 

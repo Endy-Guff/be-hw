@@ -12,7 +12,7 @@ export const createVideo = (data: ICreateVideoDto): IVideoDto => {
     id,
     title: data.title,
     author: data.author,
-    canBeDownloaded: true,
+    canBeDownloaded: false,
     minAgeRestriction: null,
     createdAt: createdAt.toISOString(),
     publicationDate: publicationDate.toISOString(),

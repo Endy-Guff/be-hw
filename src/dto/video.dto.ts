@@ -5,6 +5,9 @@ export const AVAILABLE_RESOLUTIONS = [
   'P480',
   'P720',
   'P1080',
+  'P1440',
+  'P2160',
+  'P4320',
 ] as const
 
 export type TAvailableResolution = (typeof AVAILABLE_RESOLUTIONS)[number]
