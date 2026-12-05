@@ -13,24 +13,28 @@ const postBodyValidation = [
   body('title')
     .isString()
     .withMessage('title must be a string')
+    .bail()
     .trim()
     .isLength({ min: 1, max: 30 })
     .withMessage('title must be 1-30 characters'),
   body('shortDescription')
     .isString()
     .withMessage('shortDescription must be a string')
+    .bail()
     .trim()
     .isLength({ min: 1, max: 100 })
     .withMessage('shortDescription must be 1-100 characters'),
   body('content')
     .isString()
     .withMessage('content must be a string')
+    .bail()
     .trim()
     .isLength({ min: 1, max: 1000 })
     .withMessage('content must be 1-1000 characters'),
   body('blogId')
     .isString()
     .withMessage('blogId must be a string')
+    .bail()
     .trim()
     .isLength({ min: 1 })
     .withMessage('blogId is required'),

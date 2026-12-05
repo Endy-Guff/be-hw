@@ -13,21 +13,25 @@ const blogBodyValidation = [
   body('name')
     .isString()
     .withMessage('name must be a string')
+    .bail()
     .trim()
     .isLength({ min: 1, max: 15 })
     .withMessage('name must be 1-15 characters'),
   body('description')
     .isString()
     .withMessage('description must be a string')
+    .bail()
     .trim()
     .isLength({ min: 1, max: 500 })
     .withMessage('description must be 1-500 characters'),
   body('websiteUrl')
     .isString()
     .withMessage('websiteUrl must be a string')
+    .bail()
     .trim()
     .matches(/^https:\/\/([a-zA-Z0-9_-]+\.)+[a-zA-Z0-9_-]+(\/[^\s]*)?$/)
     .withMessage('websiteUrl must be a valid https URL')
+    .bail()
     .isLength({ min: 1, max: 100 })
     .withMessage('websiteUrl must be 1-100 characters'),
 ]
