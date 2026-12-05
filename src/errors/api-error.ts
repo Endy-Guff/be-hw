@@ -19,6 +19,10 @@ export class ApiError extends Error {
     return new ApiError(400, messages)
   }
 
+  static unauthorized(message = 'Unauthorized') {
+    return new ApiError(401, [{ message, field: 'authorization' }])
+  }
+
   static notFound(field = 'id', message = 'Not found') {
     return new ApiError(404, [{ message, field }])
   }
